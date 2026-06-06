@@ -1,0 +1,191 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111827;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+}
+
+.active{
+    color:#3b82f6 !important;
+}
+
+/* Header */
+
+.page-header{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.page-header h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.page-header p{
+    color:#94a3b8;
+}
+
+/* About Section */
+
+.about-container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:40px;
+    padding:40px 0;
+}
+
+.profile-card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.profile-card img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.profile-card h2{
+    margin-top:20px;
+}
+
+.profile-card span{
+    color:#3b82f6;
+}
+
+.about-content{
+    background:#1e293b;
+    padding:35px;
+    border-radius:15px;
+}
+
+.about-content h2{
+    margin-bottom:20px;
+}
+
+.about-content p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* Info Grid */
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.info-box{
+    background:#334155;
+    padding:20px;
+    border-radius:12px;
+}
+
+.info-box h3{
+    margin-bottom:10px;
+    color:#3b82f6;
+}
+
+/* Timeline */
+
+.timeline-section{
+    width:90%;
+    max-width:1000px;
+    margin:80px auto;
+}
+
+.timeline-section h2{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.timeline{
+    border-left:4px solid #3b82f6;
+    padding-left:30px;
+}
+
+.timeline-item{
+    margin-bottom:40px;
+}
+
+.year{
+    font-size:22px;
+    color:#3b82f6;
+    font-weight:bold;
+}
+
+.content{
+    background:#1e293b;
+    margin-top:10px;
+    padding:20px;
+    border-radius:12px;
+}
+
+/* Footer */
+
+footer{
+    background:#111827;
+    text-align:center;
+    padding:25px;
+    margin-top:60px;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .about-container{
+        grid-template-columns:1fr;
+    }
+
+    .info-grid{
+        grid-template-columns:1fr;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .page-header h1{
+        font-size:36px;
+    }
+}

@@ -1,0 +1,223 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    display:flex;
+    min-height:100vh;
+    background:#0f172a;
+    color:white;
+}
+
+/* Sidebar */
+
+.sidebar{
+
+    width:260px;
+
+    background:#111827;
+
+    padding:30px 20px;
+}
+
+.logo{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    margin-bottom:40px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    background:#1e293b;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.sidebar li:hover{
+    background:#3b82f6;
+}
+
+/* Main Content */
+
+.main-content{
+
+    flex:1;
+
+    padding:40px;
+}
+
+.content-section h1{
+    margin-bottom:25px;
+}
+
+/* Stats */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+}
+
+.stat-card{
+
+    background:#1e293b;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    text-align:center;
+}
+
+.stat-card h2{
+
+    color:#3b82f6;
+
+    margin-bottom:10px;
+}
+
+/* Forms */
+
+textarea,
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#334155;
+
+    color:white;
+}
+
+button{
+
+    background:#3b82f6;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    margin-right:10px;
+}
+
+button:hover{
+    background:#2563eb;
+}
+
+/* Skills */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+}
+
+table th,
+table td{
+
+    padding:15px;
+
+    border:1px solid #334155;
+}
+
+table th{
+    background:#1e293b;
+}
+
+/* Projects */
+
+.project-item{
+
+    background:#1e293b;
+
+    padding:20px;
+
+    margin-top:15px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+/* Messages */
+
+.message-card{
+
+    background:#1e293b;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    border-radius:12px;
+}
+
+.message-card h3{
+    color:#3b82f6;
+    margin-bottom:10px;
+}
+
+/* Utility */
+
+.hidden{
+    display:none;
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+    body{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+    .main-content{
+        padding:20px;
+    }
+}
